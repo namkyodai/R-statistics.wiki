@@ -1,1 +1,1 @@
-## Bayesian estimation of multiple state Markov model
+1. Bayesian estimation of multiple state Markov model
