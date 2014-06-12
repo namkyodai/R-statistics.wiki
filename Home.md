@@ -8,5 +8,5 @@ This repository is structured as follows:
 * All data are saved in sub-folder named "data"
 
 Contents of the repository are documented in two main areas: 1) Graphs and 2) Program
-* The Graph section lists up code and graphs with their descriptions
-* The Program section lists up specific programs with their descriptions
+* The [Graphs](https://github.com/namkyodai/R-statistics/wiki/Graphs) section lists up code and graphs with their descriptions
+* The [programs](https://github.com/namkyodai/R-statistics/wiki/Programs) section lists up specific programs with their descriptions
