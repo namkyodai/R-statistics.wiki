@@ -8,3 +8,16 @@ In this figure, the two shaded bars represent the percentages of each categories
 Link to the code is https://github.com/namkyodai/R-statistics/blob/master/overlapbarchart.R
 
 ***
+# Evolution of condition states in Markov model
+When working with a Markov model, drawing a evolution of condition state is sometimes useful to show the change in the state probability visually over time.
+
+An example of a 5 discrete condition state Markov transition probability is
+https://github.com/namkyodai/R-statistics/blob/master/data/mtp.csv
+
+The evolution of condition state over time will be shown in following figure.
+
+![](https://github.com/namkyodai/R-statistics/raw/master/graphs/CSevolution-Markov.png)
+
+
+
+
