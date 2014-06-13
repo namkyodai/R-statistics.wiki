@@ -1,14 +1,15 @@
-
 ***
 # Draw the fragility curve
 In structural analysis, the fragility curve is used to derive the probability of failure (or going to certain condition state) given the intensity of hazard (e.g. rock fall, magnitude of a seismic force)
 
-Following picture shows three fragility curve for 3 different condition state based on the volume of rock fall. The data is Swiss data and calculated by Dr. Dilum Fernando (dilum.fernando@uq.edu.au)
+Following picture shows three fragility curve for 3 different condition state based on the volume of rock fall. The data is Swiss data and calculated by my friend Dr. Dilum Fernando (dilum.fernando@uq.edu.au)
 
 ![](https://github.com/namkyodai/R-statistics/raw/master/graphs/fragilitycurve.png)
 
 Here goes the data and code for this graph
+
 Data: https://github.com/namkyodai/R-statistics/blob/master/data/fragility.csv
+
 Code: https://github.com/namkyodai/R-statistics/blob/master/fragility.R
 
 
