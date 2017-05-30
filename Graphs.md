@@ -4,7 +4,7 @@ In structural analysis, the fragility curve is used to derive the probability of
 
 Following picture shows three fragility curve for 3 different condition state based on the volume of rock fall. The data is Swiss data and calculated by my friend Dr. Dilum Fernando (dilum.fernando@uq.edu.au)
 
-![](https://github.com/namkyodai/R-statistics/graphs/fragilitycurve.png)
+![](https://github.com/namkyodai/R-statistics/graphs/fragilitycurve.png?raw=true)
 
 Here goes the data and code for this graph
 
