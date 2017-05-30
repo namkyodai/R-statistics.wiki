@@ -4,7 +4,7 @@ In structural analysis, the fragility curve is used to derive the probability of
 
 Following picture shows three fragility curve for 3 different condition state based on the volume of rock fall. The data is Swiss data and calculated by my friend Dr. Dilum Fernando (dilum.fernando@uq.edu.au)
 
-![](https://github.com/namkyodai/R-statistics/graphs/fragilitycurve.png?raw=true)
+![Fragility Curve](https://github.com/namkyodai/R-statistics/graphs/fragilitycurve.png)
 
 Here goes the data and code for this graph
 
@@ -18,7 +18,7 @@ Code: https://github.com/namkyodai/R-statistics/blob/master/fragility.R
 # Overlapped bar chart with pattern
 This is a simple graph that allows to plot overlapping bar on top of other. Each bar can be customized with its own pattern.
 
-![](https://github.com/namkyodai/R-statistics/raw/master/graphs/overlapbarchart.png?raw=true)
+![](https://github.com/namkyodai/R-statistics/graphs/overlapbarchart.png)
 In this figure, the two shaded bars represent the percentages of each categories (called 1 and 2). The red box is just the sum of percentage of category 1 and 2.
 
 Link to the code is https://github.com/namkyodai/R-statistics/blob/master/overlapbarchart.R
@@ -32,7 +32,7 @@ https://github.com/namkyodai/R-statistics/blob/master/data/mtp.csv
 
 The evolution of condition state over time will be shown in following figure.
 
-![](https://github.com/namkyodai/R-statistics/raw/master/graphs/CSevolution-Markov.png?raw=true)
+![](https://github.com/namkyodai/R-statistics/graphs/CSevolution-Markov.png)
 
 Link to the code is https://github.com/namkyodai/R-statistics/blob/master/conditionstateevolution-Markov.R
 
