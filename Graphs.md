@@ -18,7 +18,8 @@ Code: https://github.com/namkyodai/R-statistics/blob/master/fragility.R
 # Overlapped bar chart with pattern
 This is a simple graph that allows to plot overlapping bar on top of other. Each bar can be customized with its own pattern.
 
-![Overlap bar chart](https://github.com/namkyodai/R-statistics/graphs/overlapbarchart.jpg)
+![Overlap bar chart](https://raw.githubusercontent.com/namkyodai/R-statistics/master/graphs/overlapbarchart.jpg)
+
 In this figure, the two shaded bars represent the percentages of each categories (called 1 and 2). The red box is just the sum of percentage of category 1 and 2.
 
 Link to the code is https://github.com/namkyodai/R-statistics/blob/master/overlapbarchart.R
