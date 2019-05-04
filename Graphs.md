@@ -33,7 +33,8 @@ https://github.com/namkyodai/R-statistics/blob/master/data/mtp.csv
 
 The evolution of condition state over time will be shown in following figure.
 
-![](https://github.com/namkyodai/R-statistics/graphs/CSevolution-Markov.png)
+
+![](https://raw.githubusercontent.com/namkyodai/R-statistics/master/graphs/CSevolution-Markov.jpg)
 
 Link to the code is https://github.com/namkyodai/R-statistics/blob/master/conditionstateevolution-Markov.R
 
